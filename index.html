@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>希腊国家旅游局 · 2027 春节旅游季</title>
+<style>
+@font-face{font-family:PF;src:url('fonts/PlayfairDisplay.ttf');font-display:swap}
+@font-face{font-family:MT;src:url('fonts/Montserrat.ttf');font-display:swap}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{
+  --ink:#0B2239; --ink2:#15395C; --gold:#A8803C; --gold2:#D8BC84;
+  --paper:#FAF7F1; --paper2:#F2EDE3; --line:#E2DACB; --grey:#737C88;
+}
+html,body{height:100%}
+body{
+  font-family:MT,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  background:#0B1620;color:var(--ink);
+  display:flex;align-items:center;justify-content:center;overflow:hidden;
+}
+#bg{position:fixed;inset:0;background:url('img/santorini2.jpg') center/cover;
+  filter:blur(38px) brightness(.34) saturate(.8);transform:scale(1.15)}
+#phone{position:relative;width:430px;height:100vh;max-height:932px;background:var(--paper);
+  overflow:hidden;box-shadow:0 40px 110px rgba(0,0,0,.6)}
+@media(max-width:470px){#phone{width:100%;height:100vh;max-height:none;box-shadow:none}#bg{display:none}}
+
+.scr{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;display:none;
+  background:var(--paper);-webkit-overflow-scrolling:touch}
+.scr.on{display:block;animation:fi .36s ease}
+@keyframes fi{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+img{display:block;width:100%;height:100%;object-fit:cover}
+
+/* ---------- shared editorial bits ---------- */
+.kick{font-family:MT;font-size:10px;letter-spacing:.32em;text-transform:uppercase;
+  color:var(--gold);font-weight:600}
+.ser{font-family:PF;font-weight:700;letter-spacing:.01em}
+.rule{height:1px;background:var(--line);margin:0}
+.grule{width:46px;height:2px;background:var(--gold)}
+.cjk-ser{font-family:PF,"Songti SC","Source Han Serif SC",serif;font-weight:700}
+
+/* ================= HOME ================= */
+#home{background:var(--paper)}
+.mast{display:flex;align-items:center;justify-content:space-between;
+  padding:16px 22px 13px;position:absolute;top:0;left:0;right:0;z-index:6}
+.mast .lg{display:flex;align-items:center;gap:9px}
+.mast .lg i{width:26px;height:26px;border:1px solid rgba(255,255,255,.6);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;font-family:PF;font-size:12px;
+  color:#fff;font-style:normal;flex:none}
+.mast .lg span{font-family:MT;font-size:9.5px;letter-spacing:.26em;color:#fff;
+  text-transform:uppercase;line-height:1.5;opacity:.92}
+.mast .lg em{display:block;font-style:normal;font-size:10px;letter-spacing:.2em;opacity:.75}
+.mast .yr{font-family:PF;font-size:12px;color:#fff;opacity:.8;letter-spacing:.1em}
+
+.hero{position:relative;height:650px;overflow:hidden;cursor:pointer}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.hero .vg{position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(6,22,38,0) 48%,rgba(6,22,38,.34) 66%,rgba(6,22,38,.76) 82%,rgba(8,26,42,.96) 100%)}
+.hero .ct{position:absolute;left:38px;right:38px;bottom:124px;color:#fff;text-align:center}
+.hero .ct .k{font-family:MT;font-size:9.5px;letter-spacing:.34em;text-transform:uppercase;
+  color:var(--gold2);margin-bottom:16px;text-shadow:0 1px 12px rgba(0,0,0,.75)}
+.hero .ct h1{font-family:PF,"Songti SC",serif;font-size:42px;line-height:1.16;font-weight:700;
+  letter-spacing:.02em;text-shadow:0 2px 26px rgba(0,0,0,.4)}
+.hero .ct .en{font-family:PF;font-size:13px;font-style:italic;opacity:.82;margin-top:13px;letter-spacing:.06em}
+.hero .ct .dv{width:40px;height:1px;background:rgba(255,255,255,.5);margin:18px auto}
+.hero .ct p{font-size:12px;line-height:1.85;opacity:.9;letter-spacing:.04em;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.hero .cta{position:absolute;left:0;right:0;bottom:52px;display:flex;justify-content:center}
+.hero .cta b{font-family:MT;font-size:11.5px;letter-spacing:.2em;font-weight:600;color:#0B2239;
+  background:linear-gradient(180deg,#EBD9AE,#C9A85F);padding:14px 34px;border-radius:2px;
+  box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.hero .tk{position:absolute;left:0;right:0;bottom:18px;text-align:center;color:rgba(255,255,255,.52);
+  font-family:MT;font-size:9px;letter-spacing:.28em;text-transform:uppercase}
+
+.kv{display:block;position:relative;height:360px;margin-top:12px;overflow:hidden;cursor:pointer;
+  text-decoration:none;color:inherit}
+.kv .sh{position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(6,22,38,.46),rgba(6,22,38,.1) 38%,rgba(6,22,38,.8))}
+.kv .fr{position:absolute;left:20px;right:20px;top:24px;bottom:24px;border:1px solid rgba(255,255,255,.26)}
+.kv .c{position:absolute;left:36px;right:36px;bottom:52px;text-align:center;color:#fff}
+.kv .c .k{font-family:MT;font-size:9px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold2)}
+.kv .c h4{font-family:PF,"Songti SC",serif;font-size:34px;margin-top:14px;letter-spacing:.06em;
+  line-height:1.25;text-shadow:0 2px 24px rgba(0,0,0,.4)}
+.kv .c .dv{width:34px;height:1px;background:rgba(255,255,255,.55);margin:18px auto}
+.kv .c .e{font-family:PF;font-size:12px;letter-spacing:.24em;opacity:.84}
+.mhd{padding:42px 28px 24px;text-align:center}
+.mhd .en{font-family:PF;font-style:italic;font-size:17px;color:var(--gold);letter-spacing:.06em}
+.mhd h3{font-family:PF,"Songti SC",serif;font-size:27px;margin-top:10px;letter-spacing:.1em}
+.mhd p{font-size:11px;line-height:2;color:var(--grey);margin-top:14px;letter-spacing:.04em}
+.mosaic{position:relative;height:340px;margin:0 0 10px;cursor:pointer}
+.mosaic img{position:absolute;object-fit:cover;box-shadow:0 6px 18px rgba(11,34,57,.1)}
+
+.tag{display:block;position:relative;height:300px;overflow:hidden;cursor:pointer;margin-top:16px;text-decoration:none}
+.tag .sh{position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(6,22,38,.1),rgba(6,22,38,.18) 44%,rgba(6,22,38,.82))}
+.tag .c{position:absolute;left:24px;right:24px;bottom:22px;color:#fff}
+.tag .c .h{font-family:PF;font-size:32px;font-weight:700;letter-spacing:.04em;
+  text-shadow:0 2px 20px rgba(0,0,0,.45)}
+.tag .c .s{font-size:11.5px;margin-top:8px;opacity:.86;letter-spacing:.06em}
+
+.gov{display:flex;align-items:center;gap:14px;margin:14px 0 0;padding:22px 22px;
+  background:var(--ink);color:#fff;text-decoration:none}
+.gov i{width:34px;height:34px;flex:none;border:1px solid rgba(216,188,132,.6);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;font-family:PF;font-size:14px;
+  color:var(--gold2);font-style:normal}
+.gov .t{flex:1;min-width:0}
+.gov .t b{display:block;font-size:14px;letter-spacing:.06em;font-weight:600}
+.gov .t span{display:block;font-size:10.5px;color:rgba(255,255,255,.55);margin-top:6px;letter-spacing:.03em}
+.gov em{font-style:normal;font-family:MT;font-size:9px;letter-spacing:.14em;color:var(--gold2);flex:none}
+.sechd{padding:40px 24px 20px;text-align:center}
+.sechd .k{font-family:MT;font-size:9.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold)}
+.sechd h3{font-family:PF,"Songti SC",serif;font-size:24px;margin-top:11px;letter-spacing:.06em}
+.sechd .l{width:34px;height:1px;background:var(--line);margin:16px auto 0}
+
+.ent{display:block;cursor:pointer;text-decoration:none;color:inherit;margin:0 20px 18px;background:#fff;
+  border:1px solid var(--line);position:relative}
+.ent .no{position:absolute;top:-1px;left:-1px;z-index:3;background:var(--ink);color:#fff;
+  font-family:PF;font-size:12px;letter-spacing:.1em;padding:7px 11px}
+.ent .im{position:relative;height:214px;overflow:hidden}
+.ent .im .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,26,42,.42),rgba(8,26,42,.05) 42%,rgba(8,26,42,.66))}
+.ent .im .ov{position:absolute;left:22px;right:22px;bottom:18px;color:#fff}
+.ent .im .ov .k{font-family:MT;font-size:9px;letter-spacing:.3em;color:var(--gold2);text-transform:uppercase}
+.ent .im .ov h4{font-family:PF,"Songti SC",serif;font-size:27px;margin-top:8px;letter-spacing:.04em;line-height:1.25}
+.ent .bd{padding:17px 22px 19px}
+.ent .bd p{font-size:11.5px;line-height:1.95;color:var(--grey);letter-spacing:.03em}
+.ent .bd .go{display:flex;align-items:center;justify-content:space-between;margin-top:15px;
+  padding-top:13px;border-top:1px solid var(--paper2)}
+.ent .bd .go span{font-family:MT;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink);font-weight:600}
+.ent .bd .go i{font-style:normal;color:var(--gold);font-size:15px}
+
+.hfoot{padding:28px 24px 42px;text-align:center;border-top:1px solid var(--line);margin-top:22px}
+.hfoot .g{font-family:PF;font-size:11px;letter-spacing:.26em;color:var(--gold);text-transform:uppercase}
+.hfoot p{font-size:10px;color:#9AA2AC;margin-top:11px;line-height:1.9;letter-spacing:.06em}
+
+/* ================= QUIZ ================= */
+#quiz{background:#06182A;overflow:hidden}
+#quiz .qbg{position:absolute;inset:0;overflow:hidden}
+#quiz .qbg img{opacity:.62}
+#quiz .qbg .sh{position:absolute;inset:0;background:
+  radial-gradient(110% 60% at 50% 16%,rgba(216,188,132,.2),transparent 62%),
+  linear-gradient(180deg,rgba(5,20,36,.42),rgba(5,20,36,.78) 46%,rgba(5,20,36,.95))}
+#quiz .qbg:after{content:'';position:absolute;left:0;right:0;top:0;height:3px;
+  background:linear-gradient(90deg,transparent,rgba(216,188,132,.9),transparent)}
+.nav{position:relative;z-index:4;display:flex;align-items:center;height:52px;padding:0 16px;color:#fff}
+.nav .bk{width:30px;height:30px;display:flex;align-items:center;justify-content:center;
+  font-size:24px;line-height:1;cursor:pointer;opacity:.9}
+.nav .t{flex:1;text-align:center;font-size:13px;letter-spacing:.14em;opacity:.9;margin-right:30px}
+.qwrap{position:relative;z-index:4;height:100%;display:flex;flex-direction:column;color:#fff}
+.qtop{padding:2px 30px 0;text-align:center;flex:none}
+.qtop .bd{font-family:PF;font-size:9.5px;letter-spacing:.34em;color:var(--gold2)}
+.qtop h2{font-family:PF,"Songti SC",serif;font-size:22px;margin-top:10px;letter-spacing:.12em}
+.dots{display:flex;gap:7px;justify-content:center;margin-top:20px}
+.dots i{width:28px;height:2px;background:rgba(255,255,255,.18)}
+.dots i.on{background:var(--gold2);box-shadow:0 0 10px rgba(216,188,132,.7)}
+.qmid{flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 28px;min-height:0}
+.qn{font-family:PF;font-size:11px;letter-spacing:.3em;color:var(--gold2);margin-bottom:14px;text-align:center}
+.qt{font-family:PF,"Songti SC",serif;font-size:23px;line-height:1.62;font-weight:700;
+  margin-bottom:30px;letter-spacing:.02em;text-align:center}
+.opt{display:flex;align-items:center;gap:14px;padding:17px 18px;margin-bottom:12px;
+  border:1px solid rgba(255,255,255,.18);cursor:pointer;transition:.24s;background:rgba(255,255,255,.04)}
+.opt b{font-family:PF;font-size:14px;color:var(--gold2);width:14px;flex:none}
+.opt span{font-size:14px;letter-spacing:.05em;flex:1}
+.opt .ck{width:18px;height:18px;border:1px solid rgba(255,255,255,.28);border-radius:50%;flex:none;
+  display:flex;align-items:center;justify-content:center;font-size:11px;color:transparent}
+.opt.sel{background:linear-gradient(90deg,rgba(216,188,132,.26),rgba(216,188,132,.07));
+  border-color:var(--gold2)}
+.opt.sel .ck{background:var(--gold2);border-color:var(--gold2);color:#06182A}
+.qfoot{flex:none;padding:0 28px 26px}
+.qbtns{display:flex;gap:11px}
+.qbtns button{padding:16px 0;font-family:MT;font-size:12px;letter-spacing:.16em;font-weight:600;
+  cursor:pointer;border-radius:2px}
+.qbtns .pv{width:96px;border:1px solid rgba(255,255,255,.26);background:transparent;color:rgba(255,255,255,.76)}
+.qbtns .pv[disabled]{opacity:.3;cursor:default}
+.qbtns .nx{flex:1;border:0;background:linear-gradient(180deg,#EBD9AE,#C9A85F);color:#0B2239}
+.qbtns .nx[disabled]{background:rgba(255,255,255,.1);color:rgba(255,255,255,.34);cursor:default}
+.qhint{margin-top:16px;font-size:10px;line-height:1.9;color:rgba(255,255,255,.4);
+  letter-spacing:.06em;text-align:center}
+
+#draw{position:absolute;inset:0;z-index:9;background:#06182A;display:none;
+  flex-direction:column;align-items:center;justify-content:center;overflow:hidden}
+#draw.on{display:flex}
+#draw .dbg{position:absolute;inset:0}
+#draw .dbg img{opacity:.22}
+#draw .dbg .sh{position:absolute;inset:0;background:
+  radial-gradient(70% 50% at 50% 50%,rgba(216,188,132,.14),transparent 70%),
+  linear-gradient(180deg,rgba(5,20,36,.86),rgba(5,20,36,.95))}
+.dring{position:absolute;border:1px solid rgba(216,188,132,.3);border-radius:50%;pointer-events:none}
+.dring.r1{width:336px;height:336px;animation:spin 10s linear infinite}
+.dring.r2{width:390px;height:390px;border-style:dashed;border-color:rgba(216,188,132,.16);
+  animation:spin 22s linear infinite reverse}
+.dring.r1:before{content:'';position:absolute;top:-4px;left:50%;width:7px;height:7px;margin-left:-3.5px;
+  background:var(--gold2);border-radius:50%;box-shadow:0 0 16px 4px rgba(216,188,132,.85)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.dt{position:relative;font-family:PF;font-size:10.5px;letter-spacing:.34em;color:var(--gold2);margin-bottom:24px}
+.dwin{position:relative;width:236px;height:272px;overflow:hidden;border:1px solid rgba(216,188,132,.5);
+  box-shadow:0 0 50px rgba(216,188,132,.18)}
+.dwin:after{content:'';position:absolute;inset:0;box-shadow:inset 0 0 60px rgba(5,20,36,.85)}
+.dstrip img{width:236px;height:272px}
+.db{position:relative;margin-top:24px;font-size:12.5px;color:rgba(255,255,255,.88);letter-spacing:.18em;
+  transition:opacity .3s}
+.dpg{position:relative;margin-top:16px;width:150px;height:2px;background:rgba(255,255,255,.14)}
+.dpg i{display:block;height:100%;width:0;background:linear-gradient(90deg,#C9A85F,#EBD9AE);
+  transition:width 2.3s linear}
+
+/* ================= RESULT = 活动落地页 ================= */
+#result{background:#0C2135}
+.cert{position:relative;padding:0 0 4px}
+.cert .ph{position:relative;height:430px;overflow:hidden}
+.cert .ph .sh{position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(8,26,43,.6),rgba(8,26,43,.15) 40%,rgba(12,33,53,.96))}
+.cert .ph .fr{position:absolute;left:18px;right:18px;top:62px;bottom:20px;border:1px solid rgba(216,188,132,.4)}
+.cert .cc{position:absolute;left:34px;right:34px;bottom:34px;text-align:center;color:#fff}
+.cert .cc .seal{width:54px;height:54px;border:1px solid var(--gold2);border-radius:50%;
+  margin:0 auto 18px;display:flex;align-items:center;justify-content:center;
+  font-family:PF;font-size:17px;color:var(--gold2)}
+.cert .cc .k{font-family:MT;font-size:9px;letter-spacing:.3em;color:var(--gold2);text-transform:uppercase}
+.cert .cc h2{font-family:PF,"Songti SC",serif;font-size:29px;line-height:1.34;margin-top:13px;letter-spacing:.03em}
+.cert .cc .dv{width:34px;height:1px;background:rgba(255,255,255,.45);margin:16px auto}
+.cert .cc p{font-size:11.5px;letter-spacing:.14em;opacity:.8}
+.rtip{margin:0 20px 22px;padding:22px 22px 24px;background:rgba(255,255,255,.05);
+  border:1px solid rgba(216,188,132,.24);color:rgba(255,255,255,.76);
+  font-size:12px;line-height:2.05;letter-spacing:.03em}
+.rtip b{color:var(--gold2);font-weight:600}
+.rhd{display:flex;align-items:baseline;gap:12px;padding:0 22px 16px}
+.rhd .n{font-family:PF;font-size:12px;color:var(--gold2);letter-spacing:.2em}
+.rhd h3{font-family:PF,"Songti SC",serif;font-size:19px;color:#fff;letter-spacing:.06em}
+.rhd .ln{flex:1;height:1px;background:rgba(255,255,255,.16)}
+.rhd .ct{margin-left:auto;font-size:10.5px;color:rgba(255,255,255,.45);letter-spacing:.1em}
+.rl{padding:0 20px 4px}
+.rw{display:flex;gap:0;margin-bottom:14px;background:rgba(255,255,255,.055);
+  border:1px solid rgba(255,255,255,.1)}
+.rw .ri{width:132px;height:146px;flex:none;position:relative}
+.rw .ri b{position:absolute;top:0;left:0;background:var(--ink);color:var(--gold2);
+  font-family:PF;font-size:11px;padding:5px 9px;letter-spacing:.1em}
+.rw .rd{flex:1;padding:14px 15px;display:flex;flex-direction:column;min-width:0}
+.rw .rd .tg{font-family:MT;font-size:8.5px;letter-spacing:.22em;color:var(--gold2);text-transform:uppercase}
+.rw .rd h4{font-size:13px;line-height:1.6;color:#fff;margin:7px 0 6px;font-weight:600;letter-spacing:.02em}
+.rw .rd .m{font-size:10.5px;line-height:1.75;color:rgba(255,255,255,.5);letter-spacing:.02em}
+.rw .rd .pr{margin-top:auto;display:flex;align-items:baseline;gap:4px;color:#E8C77E}
+.rw .rd .pr i{font-style:normal;font-size:10px}
+.rw .rd .pr b{font-family:PF;font-size:21px;letter-spacing:.01em}
+.rw .rd .pr s{color:rgba(255,255,255,.34);font-size:10px;margin-left:4px}
+.hl3{display:flex;gap:1px;background:rgba(255,255,255,.1);margin:0 20px 10px;
+  border:1px solid rgba(255,255,255,.1)}
+.hl3 div{flex:1;background:rgba(255,255,255,.05);padding:18px 8px 16px;text-align:center}
+.hl3 .ic{font-size:21px;line-height:1}
+.hl3 b{display:block;font-size:12px;color:#fff;margin-top:10px;font-weight:600;letter-spacing:.04em}
+.hl3 span{display:block;font-size:10px;color:rgba(255,255,255,.5);margin-top:5px;letter-spacing:.02em}
+.tl{margin:0 20px 10px;padding:4px 0 0}
+.tl .it{display:flex;gap:14px;position:relative;padding:0 0 18px 0}
+.tl .it:last-child{padding-bottom:4px}
+.tl .it .dy{width:62px;flex:none;font-family:PF;font-size:12px;color:var(--gold2);
+  letter-spacing:.06em;padding-top:1px;text-align:right}
+.tl .it .ax{width:1px;background:rgba(216,188,132,.3);position:relative;flex:none}
+.tl .it:last-child .ax{background:transparent}
+.tl .it .ax:before{content:'';position:absolute;top:4px;left:-3px;width:7px;height:7px;
+  border-radius:50%;background:var(--gold2)}
+.tl .it .tx{flex:1;font-size:12.5px;color:rgba(255,255,255,.82);line-height:1.6;letter-spacing:.03em}
+.rnote{margin:16px 20px 128px;padding-top:16px;border-top:1px solid rgba(255,255,255,.1);
+  font-size:10.5px;line-height:1.95;color:rgba(255,255,255,.42);letter-spacing:.03em}
+.rw .tgs{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}
+.rw .tgs i{font-style:normal;font-size:9.5px;color:rgba(216,188,132,.9);
+  border:1px solid rgba(216,188,132,.34);padding:3px 6px;letter-spacing:.02em}
+.bar{position:absolute;left:0;right:0;bottom:0;display:none;gap:10px;padding:14px 18px 20px;
+  background:linear-gradient(180deg,rgba(12,33,53,0),rgba(12,33,53,.97) 36%);z-index:30}
+.bar.on{display:flex}
+.bar button{flex:1;border:0;padding:15px 0;font-family:MT;font-size:11.5px;letter-spacing:.14em;
+  font-weight:600;cursor:pointer;border-radius:2px}
+.bar .b1{background:transparent;color:#E8C77E;border:1px solid rgba(216,188,132,.6)}
+.bar .b2{background:linear-gradient(180deg,#EBD9AE,#C9A85F);color:#0B2239}
+
+/* ================= SEASON = 产品落地页（长海报） ================= */
+#season{background:var(--paper)}
+.navw{position:absolute;top:0;left:0;right:0;z-index:8}
+.navw .nav{color:#fff}
+.pst{position:relative;background:#09203A}
+.pst .p1{position:relative;height:500px;overflow:hidden}
+.pst .p1 .sh{position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(6,22,38,.5),rgba(6,22,38,.1) 36%,rgba(9,32,58,.97))}
+.pst .p1 .fr{position:absolute;left:18px;right:18px;top:60px;bottom:22px;border:1px solid rgba(216,188,132,.34)}
+.pst .p1 .ct{position:absolute;left:34px;right:34px;bottom:40px;text-align:center;color:#fff}
+.pst .p1 .ct .k{font-family:MT;font-size:9px;letter-spacing:.32em;color:var(--gold2);text-transform:uppercase}
+.pst .p1 .ct h1{font-family:PF,"Songti SC",serif;font-size:40px;line-height:1.2;margin-top:16px;letter-spacing:.04em}
+.pst .p1 .ct .dt{font-family:PF;font-size:15px;color:var(--gold2);margin-top:16px;letter-spacing:.1em}
+.pst .p1 .ct .sb{font-size:11px;line-height:1.9;opacity:.8;margin-top:10px;letter-spacing:.08em}
+.pst .p2{padding:34px 28px 30px;color:#fff;text-align:center}
+.pst .p2 .q{font-family:PF,"Songti SC",serif;font-size:17px;line-height:1.95;letter-spacing:.04em}
+.pst .p2 .q b{color:var(--gold2);font-weight:700}
+.pst .p2 .l{width:34px;height:1px;background:rgba(216,188,132,.6);margin:22px auto}
+.pst .p2 .d{font-size:11px;line-height:2.05;color:rgba(255,255,255,.62);letter-spacing:.04em;text-align:left}
+.pst .st{display:flex;border-top:1px solid rgba(255,255,255,.12)}
+.pst .st div{flex:1;padding:20px 0;text-align:center;color:#fff;border-right:1px solid rgba(255,255,255,.12)}
+.pst .st div:last-child{border:0}
+.pst .st b{display:block;font-family:PF;font-size:25px;color:var(--gold2)}
+.pst .st span{font-size:9.5px;letter-spacing:.2em;opacity:.6;margin-top:6px;display:block}
+.pst .th{display:flex;gap:1px;background:rgba(255,255,255,.12)}
+.pst .th a{flex:1;position:relative;height:120px;overflow:hidden;text-decoration:none}
+.pst .th a .sh{position:absolute;inset:0;background:rgba(6,22,38,.42)}
+.pst .th a span{position:absolute;left:0;right:0;bottom:14px;text-align:center;color:#fff;
+  font-size:11px;letter-spacing:.18em}
+.pst .th a em{position:absolute;left:0;right:0;top:16px;text-align:center;color:var(--gold2);
+  font-family:PF;font-size:9px;letter-spacing:.2em;font-style:normal}
+
+.lhd{padding:36px 22px 0;text-align:center}
+.lhd .k{font-family:MT;font-size:9.5px;letter-spacing:.32em;color:var(--gold);text-transform:uppercase}
+.lhd h3{font-family:PF,"Songti SC",serif;font-size:23px;margin-top:11px;letter-spacing:.06em}
+.chips{display:flex;gap:22px;padding:22px 22px 8px;overflow-x:auto;justify-content:center;
+  border-bottom:1px solid var(--line);margin:18px 0 0}
+.chips::-webkit-scrollbar{display:none}
+.chips span{font-size:12px;color:var(--grey);white-space:nowrap;padding-bottom:12px;
+  border-bottom:2px solid transparent;cursor:pointer;letter-spacing:.08em}
+.chips span.on{color:var(--ink);font-weight:600;border-color:var(--gold)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);
+  border-bottom:1px solid var(--line)}
+.g{display:block;text-decoration:none;color:inherit;background:#fff;padding-bottom:14px}
+.g .gi{position:relative;height:172px;overflow:hidden}
+.g .gi .tg{position:absolute;top:10px;left:10px;background:rgba(11,34,57,.86);color:var(--gold2);
+  font-family:MT;font-size:8px;letter-spacing:.18em;padding:4px 7px;text-transform:uppercase}
+.g h4{font-size:12.5px;line-height:1.6;font-weight:600;margin:13px 13px 0;letter-spacing:.02em;
+  height:40px;overflow:hidden}
+.g .gm{font-size:10px;line-height:1.7;color:var(--grey);margin:7px 13px 0;height:34px;overflow:hidden;letter-spacing:.02em}
+.g .gp{display:flex;align-items:baseline;gap:3px;margin:10px 13px 0;color:#9A2F2F}
+.g .gp i{font-style:normal;font-size:10px}
+.g .gp b{font-family:PF;font-size:20px}
+.g .gp s{color:#AEB5BE;font-size:9.5px;margin-left:3px}
+.sec{padding:34px 0 0}
+.sec .hd{text-align:center;padding:0 24px 20px}
+.sec .hd .k{font-family:MT;font-size:9.5px;letter-spacing:.32em;color:var(--gold);text-transform:uppercase}
+.sec .hd h3{font-family:PF,"Songti SC",serif;font-size:22px;margin-top:10px;letter-spacing:.06em}
+.step{display:flex;gap:1px;background:var(--line);border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line)}
+.step div{flex:1;background:#fff;padding:22px 10px 20px;text-align:center}
+.step .n{font-family:PF;font-size:22px;color:var(--gold)}
+.step b{display:block;font-size:12.5px;margin-top:9px;letter-spacing:.04em}
+.step span{display:block;font-size:10px;color:var(--grey);margin-top:6px;line-height:1.65}
+.cal{margin:0 20px}
+.cal .r{display:flex;gap:16px;padding:17px 0;border-bottom:1px solid var(--line)}
+.cal .r:last-child{border:0}
+.cal .d{width:62px;flex:none;text-align:center}
+.cal .d b{display:block;font-family:PF;font-size:20px;color:var(--ink);line-height:1}
+.cal .d span{display:block;font-size:9px;color:var(--gold);letter-spacing:.14em;margin-top:5px}
+.cal .x{flex:1}
+.cal .x h5{font-size:13px;font-weight:600;letter-spacing:.03em}
+.cal .x p{font-size:10.5px;color:var(--grey);margin-top:6px;line-height:1.75}
+.faq{margin:0 20px}
+.faq .q{border-bottom:1px solid var(--line);padding:16px 0}
+.faq .q:last-child{border:0}
+.faq .q b{display:block;font-size:12.5px;letter-spacing:.03em}
+.faq .q b:before{content:'Q';font-family:PF;color:var(--gold);margin-right:9px}
+.faq .q p{font-size:11px;color:var(--grey);line-height:1.9;margin-top:8px;padding-left:20px}
+.sban{margin:30px 20px 0;position:relative;height:180px;overflow:hidden;cursor:pointer}
+.sban .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,26,42,.3),rgba(8,26,42,.78))}
+.sban .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;
+  justify-content:center;color:#fff;text-align:center}
+.sban .c .k{font-family:MT;font-size:9px;letter-spacing:.3em;color:var(--gold2)}
+.sban .c h4{font-family:PF,"Songti SC",serif;font-size:24px;margin-top:10px;letter-spacing:.05em}
+.sban .c em{font-style:normal;margin-top:14px;font-family:MT;font-size:10.5px;letter-spacing:.18em;
+  background:linear-gradient(180deg,#EBD9AE,#C9A85F);color:#0B2239;padding:10px 24px}
+.note{margin:26px 20px 0;padding:18px 18px 19px;background:var(--paper2);border:1px solid var(--line)}
+.note b{display:block;font-size:11px;letter-spacing:.16em;color:var(--ink)}
+.note p{font-size:10px;line-height:1.95;color:var(--grey);margin-top:9px;letter-spacing:.02em}
+.sfoot{padding:30px 24px 46px;text-align:center}
+.sfoot .g2{font-family:PF;font-size:10.5px;letter-spacing:.26em;color:var(--gold);text-transform:uppercase}
+.sfoot p{font-size:10px;color:#9AA2AC;margin-top:10px;line-height:1.9}
+
+/* ================= MODALS ================= */
+.mask{position:absolute;inset:0;background:rgba(6,18,30,.76);backdrop-filter:blur(5px);
+  display:none;align-items:center;justify-content:center;z-index:40;padding:26px}
+.mask.on{display:flex;animation:fi .24s ease}
+.mask.succ{z-index:60;background:rgba(6,18,30,.82)}
+.sbox{width:100%;max-width:320px;background:var(--paper);text-align:center;padding:36px 26px 28px}
+.scheck{width:62px;height:62px;margin:0 auto 20px;border-radius:50%;
+  background:linear-gradient(180deg,#EBD9AE,#C9A85F);color:#0B2239;display:flex;
+  align-items:center;justify-content:center;font-size:30px;box-shadow:0 8px 24px rgba(168,128,60,.35)}
+.sbox h3{font-family:PF,"Songti SC",serif;font-size:20px;color:var(--ink);letter-spacing:.06em}
+.sbox p{font-size:11px;line-height:1.9;color:var(--grey);margin-top:12px}
+.sbox .sshare{margin-top:20px;font-size:10.5px;line-height:1.8;color:var(--gold);letter-spacing:.04em}
+.sbtnrow{display:flex;gap:10px;margin-top:20px}
+.sbtnrow button{flex:1;border:0;padding:12px 0;font-family:MT;font-size:11px;letter-spacing:.08em;cursor:pointer}
+.sbtnrow .sbtn2{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.sbtnrow .sbtn1{background:linear-gradient(180deg,#EBD9AE,#C9A85F);color:#0B2239}
+.mbox{width:100%;background:var(--paper);overflow:hidden;position:relative}
+.mh{background:var(--ink);padding:24px 26px 20px;text-align:center;color:#fff;position:relative}
+.mh:after{content:'';position:absolute;left:0;right:0;bottom:0;height:2px;
+  background:linear-gradient(90deg,transparent,var(--gold2),transparent)}
+.mh .close{position:absolute;top:12px;right:14px;width:28px;height:28px;display:flex;
+  align-items:center;justify-content:center;font-size:20px;opacity:.6;cursor:pointer}
+.mh .e{font-family:MT;font-size:9px;letter-spacing:.3em;color:var(--gold2)}
+.mh h3{font-family:PF,"Songti SC",serif;font-size:21px;margin-top:9px;letter-spacing:.06em}
+.mb{padding:22px 26px 20px;text-align:center}
+.gift{font-size:44px;line-height:1;margin-bottom:12px}
+.mb h4{font-size:15px;font-weight:600;letter-spacing:.04em}
+.mb p{font-size:11px;line-height:1.85;color:var(--grey);margin-top:9px}
+.gway{margin:0 22px 18px;padding:14px 16px;background:var(--paper2);border:1px solid var(--line);text-align:left}
+.gway b{display:block;font-size:10.5px;letter-spacing:.16em;color:var(--ink)}
+.gway span{display:block;font-size:10.5px;line-height:1.9;color:var(--grey);margin-top:7px}
+.gway.top{margin:0;padding:11px 26px;background:#F4EFE4;border:0;border-bottom:1px solid var(--line)}
+.gway.top b{font-size:9.5px;letter-spacing:.2em;color:var(--gold)}
+.gway.top span{margin-top:4px;font-size:10px;line-height:1.75;color:#6A7079}
+.mf{padding:0 22px 20px}
+.mf button{width:100%;border:0;padding:15px 0;background:var(--ink);color:#fff;
+  font-family:MT;font-size:11.5px;letter-spacing:.16em;cursor:pointer}
+/* 分享领好礼：抽奖 / 查看 两种状态 */
+.mh.view{background:linear-gradient(135deg,#15395C,#0B2239)}
+.claim-form{margin-top:16px;text-align:left}
+.gaddr{margin-top:16px;padding:12px 14px;background:var(--paper2);border:1px solid var(--line);text-align:left}
+.gaddr .ga-t{font-size:9px;letter-spacing:.2em;color:var(--gold);margin-bottom:10px}
+.ga-row{display:flex;font-size:10.5px;line-height:1.9;color:var(--grey);gap:12px}
+.ga-row span{flex:0 0 60px;color:var(--ink)}
+.ga-row b{flex:1;font-weight:400;word-break:break-all}
+.mf .greset{margin-top:0;text-align:center;font-size:10px;color:#9AA2AC;
+  letter-spacing:.06em;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+/* 收件信息表单 */
+.fld{display:block;margin-bottom:12px;text-align:left}
+.fld span{display:block;font-size:10px;letter-spacing:.16em;color:var(--ink);margin-bottom:6px}
+.fld i{font-style:normal;color:#B4472F;margin-left:2px}
+.fld input,.fld textarea{width:100%;border:1px solid var(--line);background:#fff;
+  padding:9px 12px;font-family:MT;font-size:12px;color:var(--ink);outline:none;resize:none;border-radius:0}
+.fld input:focus,.fld textarea:focus{border-color:var(--gold)}
+.fld input::placeholder,.fld textarea::placeholder{color:#B7BCC2}
+.ferr{min-height:15px;font-size:10px;color:#B4472F;text-align:left;margin-bottom:5px}
+.fsub{width:100%;border:0;padding:12px 0;background:linear-gradient(180deg,#EBD9AE,#C9A85F);
+  color:#0B2239;font-family:MT;font-size:11.5px;letter-spacing:.16em;cursor:pointer}
+.fnote{font-size:9.5px;color:var(--grey);line-height:1.8;text-align:center;margin-top:12px}
+.pwrap{width:100%;text-align:center}
+.pwrap img{width:100%;height:auto;box-shadow:0 26px 60px rgba(0,0,0,.5)}
+.pwrap p{color:rgba(255,255,255,.72);font-size:11px;margin-top:18px;letter-spacing:.06em}
+.pbar{display:flex;gap:10px;justify-content:center;align-items:center;margin-top:22px}
+.pw{position:relative;display:inline-block}
+.ptag{position:absolute;right:-10px;top:-13px;white-space:nowrap;
+  font-size:8.5px;letter-spacing:.02em;color:#0B2239;background:linear-gradient(180deg,#EBD9AE,#C9A85F);
+  padding:3px 7px;border-radius:9px;box-shadow:0 2px 7px rgba(0,0,0,.3)}
+.ptag:after{content:'';position:absolute;left:9px;bottom:-4px;
+  border-left:4px solid transparent;border-right:4px solid transparent;border-top:4px solid #C9A85F}
+.pb{margin:0;display:inline-block;background:linear-gradient(180deg,#EBD9AE,#C9A85F);
+  color:#0B2239;font-family:MT;font-size:11.5px;letter-spacing:.16em;padding:13px 30px;cursor:pointer}
+.pb.ghost{background:transparent;color:#EBD9AE;border:1px solid rgba(235,217,174,.7)}
+
+/* ===== 产品详情页 ===== */
+#detail{background:var(--paper)}
+#detail .dhero{position:relative;height:420px;overflow:hidden}
+#detail .dhero>img{width:100%;height:100%;object-fit:cover}
+#detail .dhero .sh{position:absolute;inset:0;background:
+ linear-gradient(180deg,rgba(8,26,42,.52),rgba(8,26,42,.08) 40%,rgba(8,26,42,.82))}
+#detail .dhero .fr{position:absolute;left:18px;right:18px;top:62px;bottom:20px;border:1px solid rgba(216,188,132,.34)}
+#detail .dhero .c{position:absolute;left:30px;right:30px;bottom:34px;color:#fff;z-index:3}
+#detail .dhero .c .k{font-family:MT;font-size:9.5px;letter-spacing:.3em;color:var(--gold2);margin-bottom:12px}
+#detail .dhero .c h1{font-family:PF;font-size:27px;line-height:1.3;font-weight:700}
+#detail .dhero .c .dv{width:34px;height:1px;background:var(--gold2);margin:14px 0 12px}
+#detail .dhero .c .s{font-size:11.5px;line-height:1.8;opacity:.86}
+#detail .dprice{display:flex;align-items:flex-end;justify-content:space-between;
+ padding:20px 22px 18px;background:#fff;border-bottom:1px solid var(--line)}
+#detail .dprice .l{display:flex;align-items:baseline;color:#A8803C}
+#detail .dprice .l i{font-size:12px;font-style:normal}
+#detail .dprice .l b{font-family:PF;font-size:30px;font-weight:700;margin:0 4px}
+#detail .dprice .l s{color:var(--grey);font-size:11px;margin-left:8px;opacity:.7}
+#detail .dprice .r{text-align:right;font-family:MT;font-size:9px;letter-spacing:.2em;color:var(--grey)}
+#detail .dprice .r b{display:block;font-family:PF;font-size:15px;color:var(--ink);letter-spacing:0;margin-top:3px}
+#detail .dmeta{display:flex;flex-wrap:wrap;gap:7px;padding:16px 22px 4px}
+#detail .dmeta i{font-style:normal;font-size:10.5px;color:var(--ink2);
+ border:1px solid var(--line);background:#fff;padding:5px 10px;letter-spacing:.04em}
+#detail .dsec{padding:26px 22px 0}
+#detail .dsec .hd{margin-bottom:16px}
+#detail .dsec .hd .k{font-family:MT;font-size:9px;letter-spacing:.3em;color:var(--gold);margin-bottom:7px}
+#detail .dsec .hd h3{font-family:PF;font-size:19px;color:var(--ink);font-weight:700}
+#detail .dpace .r{display:flex;gap:14px;padding:13px 0;border-top:1px solid var(--line)}
+#detail .dpace .r:last-child{border-bottom:1px solid var(--line)}
+#detail .dpace .r b{font-family:MT;font-size:10px;letter-spacing:.14em;color:var(--gold);
+ min-width:52px;padding-top:2px}
+#detail .dpace .r span{font-size:12.5px;line-height:1.7;color:var(--ink2)}
+#detail .dinc div{display:flex;gap:10px;font-size:12.5px;line-height:1.85;color:var(--ink2);margin-bottom:6px}
+#detail .dinc div em{color:var(--gold);font-style:normal}
+#detail .dnote{font-size:11.5px;line-height:1.95;color:var(--grey);
+ background:var(--paper2);border-left:2px solid var(--gold2);padding:14px 16px}
+#detail .dpad{height:110px}
+#dbar{background:#fff;border-top:1px solid var(--line);padding:13px 18px 18px;
+ box-shadow:0 -10px 24px rgba(11,34,57,.07)}
+#dbar .b1{background:transparent;color:var(--ink2);border:1px solid var(--line);flex:0 0 36%}
+#dbar .b2{background:linear-gradient(180deg,#15395C,#0B2239);color:#EBD9AE}
+</style>
+</head>
+<body>
+<div id="bg"></div>
+<div id="phone">
+
+<!-- ================= HOME ================= -->
+<section class="scr on" id="home">
+  <div class="mast">
+    <div class="lg"><i>Ω</i><span>VISIT GREECE<em>希腊国家旅游局</em></span></div>
+    <div class="yr">2027</div>
+  </div>
+
+  <div class="hero" onclick="go('quiz')">
+    <img src="img/hero-poster.jpg" alt="">
+    <div class="vg"></div>
+    <div class="ct">
+      <div class="k">Interactive · 限时互动</div>
+      <p>回答三个关于希腊的问题<br>获得一条为你而生的专属路线</p>
+    </div>
+    <div class="cta"><b>点击测试 · 礼遇希腊</b></div>
+    <div class="tk">Greek Soul Test · 一分钟得到你的专属路线</div>
+  </div>
+
+  <div class="mhd">
+    <div class="en">Timeless Elegance</div>
+    <h3>去希腊 过新年 永恒如约</h3>
+    <p>蓝顶与白墙、神庙与橄榄、海风与晚餐<br>这片土地把三千年过成了日常</p>
+  </div>
+
+  <div class="mosaic" onclick="go('season')">
+    <img style="left:16px;top:34px;width:80px;height:80px"   src="img/food2.jpg">
+    <img style="left:104px;top:8px;width:92px;height:116px"  src="img/acropolis4.jpg">
+    <img style="left:204px;top:30px;width:74px;height:74px"  src="img/mykonos4.jpg">
+    <img style="left:286px;top:0px;width:128px;height:92px"  src="img/acropolis2.jpg">
+    <img style="left:12px;top:126px;width:84px;height:104px" src="img/bluedome3.jpg">
+    <img style="left:104px;top:136px;width:92px;height:92px" src="img/zakynthos2.jpg">
+    <img style="left:204px;top:116px;width:74px;height:98px" src="img/meteoraX2.jpg">
+    <img style="left:286px;top:102px;width:128px;height:84px" src="img/rhodes1.jpg">
+    <img style="left:24px;top:240px;width:72px;height:72px"  src="img/olive3.jpg">
+    <img style="left:104px;top:238px;width:112px;height:80px" src="img/santorini2.jpg">
+    <img style="left:226px;top:224px;width:76px;height:96px" src="img/food4.jpg">
+    <img style="left:312px;top:196px;width:86px;height:86px" src="img/cruise2.jpg">
+  </div>
+
+  <a class="tag" onclick="openFeatured()">
+    <img src="img/zakynthos1.jpg" alt=""><div class="sh"></div>
+    <div class="c"><div class="h">官方推荐</div><div class="s">雅典 + 圣托里尼 7 天 5 晚 经典首选 · 点击查看行程</div></div>
+  </a>
+
+  <div class="note" style="margin:26px 20px 0">
+    <b>活动说明</b>
+    <p>活动时间 2027.02.06 — 03.15。答题可得一条专属希腊路线，首次分享可抽奖领取伴手礼一份，再次分享可查看已获好礼，数量有限。<br>
+    价格为含税起价，以实际下单页面为准，最终解释权归主办方所有。</p>
+  </div>
+
+  <div class="hfoot">
+    <div class="g">Greek National Tourism Organisation</div>
+    <p>希腊国家旅游局 × 众信旅游 联合呈现<br>本页为演示版本，产品信息以实际销售页面为准</p>
+  </div>
+</section>
+
+<!-- ================= QUIZ ================= -->
+<section class="scr" id="quiz">
+  <div class="qbg"><img src="img/bluedome2.jpg" alt=""><div class="sh"></div></div>
+  <div class="qwrap">
+    <div class="nav"><div class="bk" onclick="go('home')">‹</div><div class="t">我的希腊灵魂测试</div></div>
+    <div class="qtop">
+      <div class="bd">Greek Soul Test · 2027 春节旅游季</div>
+      <h2>三道题，找到你的希腊</h2>
+      <div class="dots" id="dots"><i class="on"></i><i></i><i></i></div>
+    </div>
+    <div class="qmid">
+      <div class="qn" id="qn">QUESTION 01 / 03</div>
+      <div class="qt" id="qt"></div>
+      <div id="opts"></div>
+    </div>
+    <div class="qfoot">
+      <div class="qbtns">
+        <button class="pv" id="qpv" onclick="prevQ()">上一题</button>
+        <button class="nx" id="qnx" onclick="nextQ()">请选择答案</button>
+      </div>
+      <div class="qhint">选中后可修改，确认无误再点下一题</div>
+    </div>
+  </div>
+  <div id="draw">
+    <div class="dbg"><img src="img/santorini2.jpg" alt=""><div class="sh"></div></div>
+    <div class="dring r1"></div><div class="dring r2"></div>
+    <div class="dt">MATCHING YOUR GREECE</div>
+    <div class="dwin"><div class="dstrip" id="strip"></div></div>
+    <div class="db" id="dbtxt">正在读取你的三个答案…</div>
+    <div class="dpg"><i id="dpgi"></i></div>
+  </div>
+</section>
+
+<!-- ================= RESULT · 活动落地页 ================= -->
+<section class="scr" id="result">
+  <div class="navw"><div class="nav"><div class="bk" onclick="go('home')">‹</div><div class="t">我的专属路线</div></div></div>
+  <div class="cert">
+    <div class="ph">
+      <img id="rimg" src="" alt="">
+      <div class="sh"></div><div class="fr"></div>
+      <div class="cc">
+        <div class="seal">Ω</div>
+        <div class="k" id="rk"></div>
+        <h2 id="rt"></h2>
+        <div class="dv"></div>
+        <p id="rs"></p>
+      </div>
+    </div>
+  </div>
+  <div class="rtip" id="rtip"></div>
+
+  <div class="rhd"><div class="n">Ω</div><h3>为你推荐的行程</h3><div class="ct" id="rcnt"></div></div>
+  <div class="rl" id="rlist"></div>
+
+  <div class="rnote">
+    本路线由希腊国家旅游局与众信旅游共同推荐，产品由众信旅游直采供应。<br>
+    春节档期位置有限，下单前请与顾问确认实际可售日期。
+  </div>
+</section>
+
+<!-- ================= SEASON · 产品落地页 ================= -->
+<section class="scr" id="season">
+  <div class="navw"><div class="nav"><div class="bk" onclick="go('home')">‹</div><div class="t">希腊春节旅游季</div></div></div>
+  <div class="pst">
+    <div class="p1">
+      <img src="img/zakynthos1.jpg" alt="">
+      <div class="sh"></div><div class="fr"></div>
+      <div class="ct">
+        <div class="k">Greece · Spring Festival Season</div>
+        <h1>去希腊 过新年<br>永恒如约</h1>
+        <div class="dt">2027.02.06 — 03.15</div>
+        <div class="sb">爱琴海与古典名城全线上新<br>希腊国家旅游局 × 众信旅游</div>
+      </div>
+    </div>
+    <div class="p2">
+      <div class="q">春节的希腊，<b>人少、光好、海是空的</b>。<br>这是走进卫城与爱琴海最安静的窗口。</div>
+      <div class="l"></div>
+      <div class="d">二月的希腊平均气温 12—17℃，是全年最舒适的徒步与看海季节；卫城、德尔菲、迈泰奥拉几乎没有排队，爱琴海岛屿的悬崖酒店在此期间开放春季房价。本季共上线 9 条线路，覆盖海岛度假、古典文化、美食慢旅与爱琴海邮轮四类玩法，全部由众信旅游直采供应。</div>
+    </div>
+    <div class="st">
+      <div><b>9</b><span>条线路</span></div>
+      <div><b>4</b><span>大主题</span></div>
+      <div><b>38</b><span>天会期</span></div>
+    </div>
+    <div class="th">
+      <a onclick="renderSeason('a');document.getElementById('chips').scrollIntoView({behavior:'smooth'})"><img src="img/santorini2.jpg" alt=""><div class="sh"></div><em>ISLANDS</em><span>海岛度假</span></a>
+      <a onclick="renderSeason('b');document.getElementById('chips').scrollIntoView({behavior:'smooth'})"><img src="img/acropolis2.jpg" alt=""><div class="sh"></div><em>CLASSICAL</em><span>古典文化</span></a>
+      <a onclick="renderSeason('c');document.getElementById('chips').scrollIntoView({behavior:'smooth'})"><img src="img/food1.jpg" alt=""><div class="sh"></div><em>GOURMET</em><span>美食慢旅</span></a>
+    </div>
+  </div>
+
+  <div class="lhd">
+    <div class="k">All Itineraries</div>
+    <h3>全部希腊线路</h3>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="slist"></div>
+
+  <div class="sec">
+    <div class="hd"><div class="k">Good to Know</div><h3>出发前想知道的</h3></div>
+    <div class="faq">
+      <div class="q"><b>春节去希腊要办什么签证？</b><p>申根签证，建议提前 30—45 天递交；众信可代办并提供资料清单。</p></div>
+      <div class="q"><b>飞行时间多久？</b><p>北京、上海直飞雅典约 10—11 小时，春节档期有加班机。</p></div>
+      <div class="q"><b>二月的希腊冷吗？</b><p>雅典白天 12—17℃，海岛略低且风大，带防风外套即可，比国内同期温暖。</p></div>
+      <div class="q"><b>海岛二月开放吗？</b><p>圣托里尼、米科诺斯主要酒店与渡轮正常运营，游客少、价格低于旺季。</p></div>
+    </div>
+  </div>
+
+  <div class="note">
+    <b>活动说明</b>
+    <p>活动时间 2027.02.06 — 03.15。每位用户首次分享可参与抽奖领取伴手礼一份，后续分享可查看已获好礼，数量有限先到先得。<br>
+    产品价格为含税起价，以实际下单页面为准。本活动最终解释权归希腊国家旅游局与众信旅游所有。</p>
+  </div>
+
+  <div class="sfoot">
+    <div class="g2">Visit Greece · 众信旅游</div>
+    <p>价格为演示数据，实际以众信旅游销售页面为准</p>
+  </div>
+</section>
+
+<!-- ================= PRODUCT DETAIL ================= -->
+<section class="scr" id="detail">
+  <div class="navw"><div class="nav"><div class="bk" onclick="backDetail()">‹</div><div class="t">产品详情</div></div></div>
+  <div class="dhero">
+    <img id="dh" src="" alt=""><div class="sh"></div><div class="fr"></div>
+    <div class="c">
+      <div class="k" id="dtag"></div>
+      <h1 id="dtitle"></h1>
+      <div class="dv"></div>
+      <div class="s" id="dsub"></div>
+    </div>
+  </div>
+  <div class="dprice">
+    <div class="l"><i>¥</i><b id="dprc"></b><i>起 / 人</i><s id="dold"></s></div>
+    <div class="r">DEPARTURE<b id="ddays"></b></div>
+  </div>
+  <div class="dmeta" id="dmeta"></div>
+  <div class="dsec">
+    <div class="hd"><div class="k">Itinerary</div><h3>行程安排</h3></div>
+    <div class="dpace" id="dpace"></div>
+  </div>
+  <div class="dsec">
+    <div class="hd"><div class="k">Inclusions</div><h3>费用包含</h3></div>
+    <div class="dinc" id="dinc">
+    </div>
+  </div>
+  <div class="dsec">
+    <div class="hd"><div class="k">Notice</div><h3>预订须知</h3></div>
+    <div class="dnote">本产品由众信旅游直采供应，春节档期位置有限，以顾问确认的可售日期为准。<br>
+    页面价格为含税起价，实际报价因出发日期、房型与人数而异。点击下方预订后，定制顾问会与你确认行程细节并出正式报价。</div>
+  </div>
+  <div class="dpad"></div>
+</section>
+
+<!-- ================= MODALS ================= -->
+<div class="bar" id="rbar">
+  <button class="b1" onclick="openGift()">分享领好礼</button>
+  <button class="b2" onclick="openPoster()">生成分享海报</button>
+</div>
+
+<div class="bar" id="dbar">
+  <button class="b1" onclick="go('season')">看更多线路</button>
+  <button class="b2" onclick="openBook()">预订行程</button>
+</div>
+
+<div class="mask succ" id="msuccess">
+  <div class="sbox">
+    <div class="scheck">✓</div>
+    <h3>领取成功</h3>
+    <p>收件信息已登记，我们会尽快为你安排寄送，请留意后续通知。</p>
+    <div class="sshare">分享这张海报给好友，一起开启希腊之旅</div>
+    <div class="sbtnrow">
+      <button class="sbtn2" onclick="showWonGift()">查看我的好礼</button>
+      <button class="sbtn1" onclick="shareAgain()">分享好友</button>
+    </div>
+  </div>
+</div>
+
+<div class="mask" id="mgift" onclick="closeGift(event)">
+  <div class="mbox" onclick="event.stopPropagation()">
+    <div class="mh" id="gmh">
+      <div class="close" id="gclose" onclick="closeGift()">×</div>
+      <div class="e" id="geyebrow">CONGRATULATIONS</div>
+      <h3 id="gtitle">恭喜你，中奖啦</h3>
+    </div>
+    <div class="gway top" id="gway">
+      <b>领取提示</b>
+      <span id="gwayText">奖品由运营部统一寄送，预计活动结束后 15 个工作日内完成，收件信息将作为寄送依据。</span>
+    </div>
+    <div class="mb">
+      <div class="gift" id="gicon">🎁</div>
+      <h4 id="gname"></h4>
+      <p id="gdesc"></p>
+      <div class="claim-form" id="claimForm">
+        <label class="fld"><span>收件人姓名 <i>*</i></span><input id="afName" type="text" maxlength="20" required placeholder="请输入收件人姓名"></label>
+        <label class="fld"><span>手机号 <i>*</i></span><input id="afPhone" type="tel" maxlength="11" inputmode="numeric" required placeholder="请输入 11 位手机号"></label>
+        <label class="fld"><span>收件地址 <i>*</i></span><textarea id="afAddr" rows="2" maxlength="120" required placeholder="请输入详细收件地址"></textarea></label>
+        <div class="ferr" id="afErr"></div>
+        <button class="fsub" onclick="submitAddr()">提交并领取</button>
+      </div>
+      <div class="gaddr" id="gaddr">
+        <div class="ga-t">收件信息</div>
+        <div class="ga-row"><span>收件人</span><b id="gaName"></b></div>
+        <div class="ga-row"><span>手机号</span><b id="gaPhone"></b></div>
+        <div class="ga-row"><span>收件地址</span><b id="gaAddr"></b></div>
+      </div>
+    </div>
+    <div class="mf">
+      <div class="greset" id="greset" onclick="resetGift()">演示：重置抽奖状态</div>
+    </div>
+  </div>
+</div>
+
+<div class="mask" id="mposter" onclick="closeAll(event)">
+  <div class="pwrap" onclick="event.stopPropagation()">
+    <img id="pimg" src="" alt="">
+    <p>长按保存图片 · 分享到微信好友或朋友圈</p>
+    <div class="pbar">
+      <div class="pw">
+        <div class="ptag" id="pshareTag">🎁 首次有好礼</div>
+        <div class="pb ghost" id="pshare" onclick="shareAction()">分享好友</div>
+      </div>
+      <div class="pb" onclick="closeAll()">保存海报</div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<div class="mask" id="mbook" onclick="closeAll(event)">
+  <div class="mbox" onclick="event.stopPropagation()">
+    <div class="mh">
+      <div class="close" onclick="closeAll()">×</div>
+      <div class="e">BOOKING RECEIVED</div>
+      <h3>预订意向已提交</h3>
+    </div>
+    <div class="mb">
+      <div class="gift">✈️</div>
+      <h4 id="bkname"></h4>
+      <p>我们已记录你对这条行程的预订意向。</p>
+    </div>
+    <div class="gway">
+      <b>接下来</b>
+      <span>众信定制顾问将在 24 小时内与你联系，确认出发日期、房型与同行人数，并出具正式报价与签证资料清单。</span>
+    </div>
+    <div class="mf"><button onclick="closeAll()">我知道了</button></div>
+  </div>
+</div>
+
+<script>
+/* ---------------- data ---------------- */
+const QS=[
+ {q:'以蓝顶白墙的教堂闻名、被称作「爱琴海明珠」的岛屿是？',o:['米科诺斯岛','圣托里尼岛','罗德岛'],a:1},
+ {q:'雅典卫城山顶上最具代表性的神庙是？',o:['帕特农神庙','宙斯神庙','波塞冬神庙'],a:0},
+ {q:'希腊人餐桌上最经典的国民沙拉是？',o:['凯撒沙拉','尼斯沙拉','希腊沙拉 Horiatiki'],a:2}
+];
+const P=(img,tag,title,meta,price,old)=>({img,tag,title,meta,price,old});
+const ROUTES={
+ a:{k:'Route A · Cycladic Blue',t:'蓝白印象<br>爱琴海岛屿之旅',s:'圣托里尼 · 米科诺斯 · 纳克索斯',
+    hero:'img/bluedome1.jpg',poster:'img/poster_a.jpg',
+    hl:[['⛵','岛际渡轮','头等舱直达'],['🌅','伊亚日落','悬崖酒店 2 晚'],['🏊','无边泳池','海景房升级']],
+    pace:[['D1','雅典抵达 · 卫城脚下安顿'],['D2–D4','圣托里尼 · 伊亚日落与火山岛'],['D5–D7','米科诺斯 · 小威尼斯与天堂海滩'],['D8','雅典返程 · 市集买手礼']],
+    tip:'你的答案偏向<b>风景与松弛感</b>。爱琴海的白房子、蓝圆顶与日落，是希腊最经典的打开方式。以下 3 条线路由众信旅游供应，支持春节期间出发。',
+    list:[
+      P('img/santorini2.jpg','BEST SELLER','圣托里尼 · 米科诺斯 8 天 6 晚 自由行','直飞雅典 · 悬崖酒店 2 晚 · 含岛际渡轮','13,800','15,600'),
+      P('img/mykonos2.jpg','SLOW TRAVEL','爱琴海三岛慢游 10 天 8 晚 半自助','圣托里尼 · 米科诺斯 · 纳克索斯 · 中文领队','16,900','18,900'),
+      P('img/bluedome3.jpg','PRIVATE','圣托里尼悬崖酒店 4 晚私享套餐','无边泳池海景房 · 含日落游船与晚宴','9,200',''),
+      P('img/zakynthos2.jpg','ISLAND','扎金索斯 + 科孚岛 双岛 10 天 8 晚','沉船湾游船 · 蓝洞浮潜 · 含岛际交通','17,400','19,000'),
+      P('img/bluedome1.jpg','CLASSIC','雅典 + 圣托里尼 7 天 5 晚 经典首选','初访希腊首选 · 含卫城与伊亚日落','11,600','12,800'),
+      P('img/cruise2.jpg','CRUISE','爱琴海四岛邮轮 4 天 3 晚','含船上全餐 · 岸上观光 · 内舱起订','6,900','7,800'),
+      P('img/mykonos4.jpg','DAY TOUR','米科诺斯跳岛一日游 三选一','提洛岛 / 天堂海滩 / 风车日落','680',''),
+      P('img/zakynthos1.jpg','EXPERIENCE','圣托里尼日落游船 + 火山岛温泉','含船上晚餐 · 中文随船助理','1,280','')
+    ]},
+ b:{k:'Route B · Ancient Paths',t:'古典巡礼<br>众神与神话之路',s:'雅典 · 德尔菲 · 迈泰奥拉',
+    hero:'img/acropolis2.jpg',poster:'img/poster_b.jpg',
+    hl:[['🏛','六大世遗','一线串联'],['🎧','中文讲解','持证历史向导'],['⛰','迈泰奥拉','山顶修道院']],
+    pace:[['D1–D3','雅典 · 卫城与卫城博物馆'],['D4–D5','德尔菲 · 神谕之地与圣道'],['D6–D8','迈泰奥拉 · 悬崖修道院群'],['D9','雅典返程']],
+    tip:'你的答案偏向<b>历史与人文</b>。从卫城到德尔菲神谕之地，再到悬崖上的迈泰奥拉修道院，这是一条读懂西方文明源头的路线。',
+    list:[
+      P('img/acropolis1.jpg','CULTURE','雅典 · 德尔菲 · 迈泰奥拉 9 天 7 晚','随团中文讲解 · 含卫城博物馆深度导览','15,600','17,200'),
+      P('img/meteoraX2.jpg','GRAND TOUR','希腊古典全景 12 天 10 晚 名城串联','六大世界遗产 · 含伯罗奔尼撒半岛','19,800','22,400'),
+      P('img/acropolis4.jpg','CITY BREAK','雅典两日私人导览 + 卫城博物馆','持证中文向导 · 专车接送 · 2 人成行','2,680',''),
+      P('img/rhodes1.jpg','HERITAGE','罗德岛中世纪古城 7 天 5 晚','骑士团城堡 · 林多斯卫城 · 老城住宿','11,900','13,200'),
+      P('img/acropolis3.jpg','DEEP DIVE','伯罗奔尼撒古迹深度 8 天 6 晚','迈锡尼 · 奥林匹亚 · 埃皮达鲁斯剧场','14,200','15,400'),
+      P('img/acropolis2.jpg','LIGHT TOUR','雅典 + 德尔菲 5 天 3 晚 轻古典','短假期首选 · 含神谕之地一日','8,900','9,800'),
+      P('img/meteoraX2.jpg','EXPERIENCE','迈泰奥拉悬崖修道院 两日专线','雅典往返 · 含两座修道院门票','1,980',''),
+      P('img/acropolis4.jpg','GUIDED','卫城博物馆 + 古市集 半日讲解','考古学背景中文向导 · 免排队入场','480','')
+    ]},
+ c:{k:'Route C · Taste of Greece',t:'味觉希腊<br>海岸美食慢旅',s:'克里特 · 伯罗奔尼撒 · 纳夫普利翁',
+    hero:'img/food1.jpg',poster:'img/poster_c.jpg',
+    hl:[['🫒','橄榄工坊','亲手冷压一瓶'],['🍽','米其林','推荐餐厅 2 顿'],['🍷','海岸酒庄','3 家私藏品鉴']],
+    pace:[['D1–D2','雅典 · 中央市场寻味'],['D3–D5','克里特 · 橄榄庄园与渔港'],['D6–D8','纳夫普利翁 · 海岸餐桌'],['D9','雅典返程']],
+    tip:'你的答案偏向<b>生活与风味</b>。橄榄油、海岸餐桌与酒庄，是希腊人真正的日常。这条线路把时间留给市集、海鲜与微醺的黄昏。',
+    list:[
+      P('img/food2.jpg','GOURMET','克里特岛美食与橄榄庄园 9 天 7 晚','橄榄油工坊体验 · 米其林推荐餐厅 2 顿','14,300','15,800'),
+      P('img/olive3.jpg','SELF-DRIVE','伯罗奔尼撒酒庄与海岸 8 天 6 晚 自驾','含租车与全险 · 3 家精品酒庄品鉴','13,100','14,600'),
+      P('img/food4.jpg','WEEKEND','雅典米其林餐桌 + 市集寻味 3 日','主厨带逛中央市场 · 含 2 次主题晚宴','4,980',''),
+      P('img/food1.jpg','SEASIDE','纳夫普利翁海岸慢食 6 天 4 晚','渔港日日新鲜 · 含两次海边长桌晚餐','10,400','11,500'),
+      P('img/food2.jpg','GRAND TOUR','希腊全境美食巡礼 11 天 9 晚','雅典 · 克里特 · 伯罗奔尼撒三地连线','18,600','20,400'),
+      P('img/olive3.jpg','WORKSHOP','克里特橄榄油工坊一日体验','亲手冷压并带走自己压的第一瓶','760',''),
+      P('img/bluedome2.jpg','TASTING','圣托里尼火山酒庄品鉴晚宴','阿西尔提可白葡萄 · 含侍酒师讲解','1,150',''),
+      P('img/food4.jpg','CITY WALK','雅典中央市场主厨带逛 半日','边走边吃 · 含 6 处本地小馆试味','390','')
+    ]}
+};
+const SEASON=[['全部',null],['海岛度假','a'],['古典文化','b'],['美食慢旅','c'],['邮轮','x']];
+const SLIST=[
+ {g:'a',...P('img/santorini2.jpg','BEST SELLER','圣托里尼 · 米科诺斯 8 天 6 晚 自由行','春节出发 · 直飞雅典 · 悬崖酒店 2 晚','13,800','15,600')},
+ {g:'b',...P('img/acropolis1.jpg','CULTURE','雅典 · 德尔菲 · 迈泰奥拉 9 天 7 晚','随团中文讲解 · 六大必访古迹','15,600','17,200')},
+ {g:'x',...P('img/cruise2.jpg','CRUISE','希腊本岛 + 爱琴海邮轮 11 天 9 晚','四岛连跳 · 含船上全餐与岸上观光','21,600','23,800')},
+ {g:'c',...P('img/food2.jpg','GOURMET','克里特岛美食与橄榄庄园 9 天 7 晚','橄榄油工坊 · 米其林推荐餐厅 2 顿','14,300','15,800')},
+ {g:'a',...P('img/zakynthos2.jpg','ISLAND','扎金索斯 + 科孚岛 双岛 10 天 8 晚','沉船湾游船 · 蓝洞浮潜 · 含岛际交通','17,400','19,000')},
+ {g:'b',...P('img/rhodes1.jpg','HERITAGE','罗德岛中世纪古城 7 天 5 晚','骑士团城堡 · 林多斯卫城 · 老城住宿','11,900','')},
+ {g:'c',...P('img/olive3.jpg','SELF-DRIVE','伯罗奔尼撒酒庄与海岸 8 天 6 晚 自驾','含租车全险 · 3 家精品酒庄品鉴','13,100','14,600')},
+ {g:'a',...P('img/mykonos2.jpg','SLOW TRAVEL','爱琴海三岛慢游 10 天 8 晚 半自助','中文领队 · 全程精品酒店','16,900','18,900')},
+ {g:'b',...P('img/meteoraX2.jpg','GRAND TOUR','希腊古典全景 12 天 10 晚 名城串联','六大世界遗产 · 含伯罗奔尼撒半岛','19,800','22,400')}
+];
+const GIFTS=[
+ {i:'✉️',n:'希腊旅游局定制明信片套装',d:'一套 6 张，取景圣托里尼、卫城与迈泰奥拉。<br>填写收件信息后 7 个工作日内寄出。'},
+ {i:'👜',n:'爱琴海蓝限量帆布包',d:'希腊国家旅游局 2027 春节季限定款。<br>全国限量 2,000 个，先到先得。'},
+ {i:'🫒',n:'克里特岛初榨橄榄油伴手礼',d:'250ml 冷压初榨装，产自克里特岛庄园。<br>份额有限，先到先得。'}
+];
+
+/* ---------------- product registry ---------------- */
+const PROD=[];
+['a','b','c'].forEach(k=>ROUTES[k].list.forEach(p=>{p.rk=k;p.id=PROD.length;PROD.push(p);}));
+SLIST.forEach(p=>{p.rk=(p.g==='x'?'a':p.g);p.id=PROD.length;PROD.push(p);});
+
+/* ---------------- router ---------------- */
+let cur='home';
+function go(id){
+  document.querySelectorAll('.scr').forEach(s=>s.classList.remove('on'));
+  const el=document.getElementById(id); el.classList.add('on'); el.scrollTop=0; cur=id;
+  document.getElementById('rbar').classList.toggle('on', id==='result');
+  document.getElementById('dbar').classList.toggle('on', id==='detail');
+  if(id==='quiz') startQuiz();
+  if(id==='result') syncGiftBtn();
+  location.hash=id;
+}
+
+/* ---------------- quiz ---------------- */
+let qi=0, ans=[null,null,null];
+function startQuiz(){ qi=0; ans=[null,null,null]; document.getElementById('draw').classList.remove('on'); renderQ(); }
+function renderQ(){
+  const q=QS[qi];
+  document.getElementById('qn').textContent='QUESTION 0'+(qi+1)+' / 03';
+  document.getElementById('qt').textContent=q.q;
+  document.querySelectorAll('#dots i').forEach((d,i)=>d.classList.toggle('on',i<=qi));
+  const box=document.getElementById('opts'); box.innerHTML='';
+  q.o.forEach((o,i)=>{
+    const d=document.createElement('div');
+    d.className='opt'+(ans[qi]===i?' sel':'');
+    d.innerHTML='<b>'+'ABC'[i]+'</b><span>'+o+'</span><div class="ck">✓</div>';
+    d.onclick=()=>{ ans[qi]=i; renderQ(); };
+    box.appendChild(d);
+  });
+  document.getElementById('qpv').disabled = qi===0;
+  const nx=document.getElementById('qnx');
+  nx.disabled = ans[qi]===null;
+  nx.textContent = ans[qi]===null ? '请选择答案' : (qi<2 ? '下 一 题' : '提交，看我的专属路线');
+}
+function prevQ(){ if(qi>0){ qi--; renderQ(); } }
+function nextQ(){
+  if(ans[qi]===null) return;
+  if(qi<2){ qi++; renderQ(); } else drawRoute();
+}
+
+const DTXT=['正在读取你的三个答案…','匹配爱琴海与古典名城…','正在生成你的专属路线…'];
+let picked='a';
+function drawRoute(){
+  const keys=['a','b','c'];
+  picked=keys[Math.floor(Math.random()*3)];
+  const strip=document.getElementById('strip');
+  strip.innerHTML='';
+  const order=[]; for(let n=0;n<7;n++) order.push(keys[n%3]); order.push(picked);
+  order.forEach(k=>{ const im=document.createElement('img'); im.src=ROUTES[k].hero; strip.appendChild(im); });
+  strip.style.transition='none'; strip.style.transform='translateY(0)';
+  document.getElementById('draw').classList.add('on');
+  const t=document.getElementById('dbtxt'), pg=document.getElementById('dpgi');
+  t.textContent=DTXT[0]; pg.style.transition='none'; pg.style.width='0';
+  setTimeout(()=>{
+    strip.style.transition='transform 2.4s cubic-bezier(.12,.72,.14,1)';
+    strip.style.transform='translateY(-'+(order.length-1)*272+'px)';
+    pg.style.transition='width 2.5s linear'; pg.style.width='100%';
+  },60);
+  [[900,1],[1800,2]].forEach(([ms,i])=>setTimeout(()=>{
+    t.style.opacity=0;
+    setTimeout(()=>{ t.textContent=DTXT[i]; t.style.opacity=1; },260);
+  },ms));
+  setTimeout(()=>showResult(picked),2750);
+}
+function showResult(k){
+  const r=ROUTES[k];
+  document.getElementById('rimg').src=r.hero;
+  document.getElementById('rk').textContent=r.k;
+  document.getElementById('rt').innerHTML=r.t;
+  document.getElementById('rs').textContent=r.s;
+  document.getElementById('rtip').innerHTML=r.tip;
+  document.getElementById('rcnt').textContent='共 '+r.list.length+' 条';
+  document.getElementById('rlist').innerHTML=r.list.map(row).join('');
+  document.getElementById('pimg').src=r.poster;
+  go('result');
+}
+
+/* 活动落地页：编号横排 */
+function row(p,i){
+  return '<div class="rw" onclick="openDetail('+p.id+')"><div class="ri"><img src="'+p.img+'"><b>0'+(i+1)+'</b></div>'
+   +'<div class="rd"><div class="tg">'+p.tag+'</div><h4>'+p.title+'</h4>'
+   +'<div class="tgs">'+p.meta.split('·').map(x=>'<i>'+x.trim()+'</i>').join('')+'</div><div class="pr"><i>¥</i><b>'+p.price+'</b><i>起</i>'
+   +(p.old?'<s>¥'+p.old+'</s>':'')+'</div></div></div>';
+}
+/* 产品落地页：双列 */
+function card2(p){
+  return '<a class="g" onclick="openDetail('+p.id+')"><div class="gi"><img src="'+p.img+'"><div class="tg">'+p.tag+'</div></div>'
+   +'<h4>'+p.title+'</h4><div class="gm">'+p.meta+'</div>'
+   +'<div class="gp"><i>¥</i><b>'+p.price+'</b><i>起</i>'+(p.old?'<s>¥'+p.old+'</s>':'')+'</div></a>';
+}
+
+/* ---------------- product detail ---------------- */
+let backTo='home';
+function openDetail(id){
+  const p=PROD[id], r=ROUTES[p.rk];
+  backTo = (cur==='detail'? backTo : cur);
+  document.getElementById('dh').src=p.img;
+  document.getElementById('dtag').textContent=p.tag+' \u00b7 \u4f17\u4fe1\u65c5\u6e38\u76f4\u91c7';
+  document.getElementById('dtitle').textContent=p.title;
+  document.getElementById('dsub').textContent=r.s;
+  document.getElementById('dprc').textContent=p.price;
+  document.getElementById('dold').textContent=p.old?'\u00a5'+p.old:'';
+  const m=p.title.match(/(\d+)\s*\u5929/);
+  document.getElementById('ddays').textContent=m?(m[1]+'\u5929\u884c\u7a0b'):'\u5355\u9879\u4f53\u9a8c';
+  document.getElementById('dmeta').innerHTML=p.meta.split('\u00b7').map(x=>'<i>'+x.trim()+'</i>').join('');
+  const pace = m ? r.pace : [['集合','市区指定地点集合，中文助理带队出发'],['体验',''+p.meta.split('·')[0].trim()+'，全程专业讲解'],['结束','送返市区或酒店，可自由延长停留']];
+  document.getElementById('dpace').innerHTML=pace.map(x=>'<div class="r"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>').join('');
+  const INC_L=['\u56fd\u9645\u5f80\u8fd4\u673a\u7968\u53ca\u7a0e\u8d39\uff0c\u542b\u56fd\u5185\u6bb5\u884c\u674e\u989d\u5ea6','\u5168\u7a0b\u7cbe\u9009\u9152\u5e97\u4f4f\u5bbf\u4e0e\u65e9\u9910','\u884c\u7a0b\u5185\u666f\u70b9\u95e8\u7968\u4e0e\u4e2d\u6587\u8bb2\u89e3','\u5f53\u5730\u7a7a\u8c03\u7528\u8f66\u4e0e\u6e2f\u53e3\u3001\u673a\u573a\u63a5\u9001','\u7533\u6839\u7b7e\u8bc1\u4ee3\u529e\u4e0e\u5883\u5916\u65c5\u884c\u4fdd\u9669'];
+  const INC_S=['\u4e13\u4e1a\u4e2d\u6587\u5411\u5bfc\u4e0e\u5168\u7a0b\u968f\u884c\u670d\u52a1','\u4f53\u9a8c\u9879\u76ee\u95e8\u7968\u4e0e\u9884\u7ea6\u540d\u989d','\u5e02\u533a\u6307\u5b9a\u8303\u56f4\u5185\u63a5\u9001','\u5f53\u65e5\u65c5\u884c\u610f\u5916\u4fdd\u9669'];
+  document.getElementById('dinc').innerHTML=(m?INC_L:INC_S).map(x=>'<div><em>\u2014</em><span>'+x+'</span></div>').join('');
+  document.getElementById('bkname').textContent=p.title;
+  go('detail');
+}
+function backDetail(){ go(backTo||'home'); }
+/* 入口三：旅游局指定的单个产品详情页（正式上线换成业务指定的众信产品 ID） */
+const FEATURED_TITLE='雅典 + 圣托里尼 7 天 5 晚 经典首选';
+function openFeatured(){
+  const p=PROD.find(x=>x.title===FEATURED_TITLE);
+  if(p) openDetail(p.id);
+}
+function openBook(){ document.getElementById('mbook').classList.add('on'); }
+
+/* ---------------- modals ---------------- */
+/* 分享领好礼：首次分享先登记收件信息再抽奖并落库，后续分享仅查看同一份奖品 */
+const GIFT_KEY='greece_gift_won';
+const ADDR_KEY='greece_gift_addr';
+function wonGift(){
+  const v=localStorage.getItem(GIFT_KEY);
+  return (v!==null && GIFTS[Number(v)]) ? Number(v) : -1;
+}
+function savedAddr(){
+  try{ return JSON.parse(localStorage.getItem(ADDR_KEY)||'null'); }catch(e){ return null; }
+}
+function syncGiftBtn(){
+  const first = wonGift()<0;
+  const b=document.querySelector('#rbar .b1');
+  if(b) b.textContent = first ? '分享领好礼' : '查看我的好礼';
+  const tag=document.getElementById('pshareTag');
+  if(tag) tag.style.display = first ? 'block' : 'none';
+}
+/* 一个弹窗三种状态：draw 首次抽奖待填地址 / claim 补填地址 / view 已领取查看 */
+let giftLocked=false;
+function fillGift(idx,mode){
+  const g=GIFTS[idx], claim=(mode==='draw'||mode==='claim');
+  giftLocked=claim;
+  document.getElementById('gicon').textContent=g.i;
+  document.getElementById('gname').textContent=g.n;
+  document.getElementById('gdesc').innerHTML=g.d;
+  const a=savedAddr()||{};
+  document.getElementById('gaName').textContent=a.name||'—';
+  document.getElementById('gaPhone').textContent=a.phone||'—';
+  document.getElementById('gaAddr').textContent=a.addr||'—';
+  document.getElementById('claimForm').style.display=claim?'block':'none';
+  document.getElementById('gaddr').style.display=claim?'none':'block';
+  document.getElementById('gclose').style.visibility=claim?'hidden':'visible';
+  document.getElementById('geyebrow').textContent='CONGRATULATIONS';
+  document.getElementById('gtitle').textContent='恭喜你，中奖啦';
+  if(claim) document.getElementById('afErr').textContent='';
+  document.getElementById('mgift').classList.add('on');
+}
+/* 统一分享入口：结果页按钮与海报弹窗按钮都走这里 */
+function shareAction(){
+  document.getElementById('mposter').classList.remove('on');
+  let idx=wonGift();
+  if(idx<0){
+    idx=Math.floor(Math.random()*GIFTS.length);
+    try{ localStorage.setItem(GIFT_KEY,String(idx)); }catch(e){}
+    syncGiftBtn();
+    fillGift(idx,'draw');
+  }else{
+    fillGift(idx, savedAddr()?'view':'claim');
+  }
+}
+function openGift(){ shareAction(); }
+function closeGift(e){
+  if(giftLocked){
+    const err=document.getElementById('afErr');
+    if(err) err.textContent='请填写完收件信息并提交后，才能关闭页面。';
+    return;
+  }
+  closeAll(e);
+}
+function submitAddr(){
+  const name=document.getElementById('afName').value.trim();
+  const phone=document.getElementById('afPhone').value.trim();
+  const addr=document.getElementById('afAddr').value.trim();
+  const err=document.getElementById('afErr');
+  if(!name){ err.textContent='请填写收件人姓名'; return; }
+  if(!/^1\d{10}$/.test(phone)){ err.textContent='请填写正确的 11 位手机号'; return; }
+  if(!addr){ err.textContent='请填写收件地址'; return; }
+  err.textContent='';
+  try{ localStorage.setItem(ADDR_KEY,JSON.stringify({name:name,phone:phone,addr:addr})); }catch(e){}
+  document.getElementById('mgift').classList.remove('on');
+  document.getElementById('msuccess').classList.add('on');
+}
+function showWonGift(){
+  document.getElementById('msuccess').classList.remove('on');
+  fillGift(wonGift(),'view');
+}
+function shareAgain(){
+  document.getElementById('msuccess').classList.remove('on');
+  openPoster();
+}
+function resetGift(){
+  try{ localStorage.removeItem(GIFT_KEY); localStorage.removeItem(ADDR_KEY); }catch(e){}
+  closeAll(); syncGiftBtn();
+  alert('演示状态已重置：下次分享将重新抽奖并填写收件信息。');
+}
+function openPoster(){ syncGiftBtn(); document.getElementById('mposter').classList.add('on'); }
+function closeAll(e){
+  if(e&&e.target&&e.target.className&&String(e.target.className).indexOf('mask')<0&&e.type==='click'&&e.currentTarget!==e.target)return;
+  document.querySelectorAll('.mask').forEach(m=>m.classList.remove('on'));
+}
+
+/* ---------------- season ---------------- */
+function renderSeason(f,nav){
+  if(nav&&cur!=='season') go('season');
+  document.getElementById('chips').innerHTML=SEASON.map(c=>
+    '<span class="'+(f===c[1]?'on':'')+'" onclick="renderSeason('+(c[1]?"'"+c[1]+"'":'null')+')">'+c[0]+'</span>').join('');
+  const l=f?SLIST.filter(p=>p.g===f):SLIST;
+  document.getElementById('slist').innerHTML=l.map(card2).join('');
+}
+renderSeason(null);
+syncGiftBtn();
+go('home');
+
+function fromHash(){
+  const h=location.hash.slice(1);
+  if(h&&h!=='result'&&h!=='detail'&&h!==cur&&document.getElementById(h)) go(h);
+}
+window.addEventListener('hashchange',fromHash);
+fromHash();
+</script>
+</body>
+</html>
